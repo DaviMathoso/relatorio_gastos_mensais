@@ -1,0 +1,19 @@
+# Ambiente e caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados pessoais — NUNCA versionar
+data/database/*.db
+data/database/*.db-*
+data/imports/*
+data/exports/*
+!data/**/.gitkeep
+config_local.py
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
